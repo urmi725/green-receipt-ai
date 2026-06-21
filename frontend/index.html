@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Receipt AI - Sustainable Shopping Insights</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <h1>Green Receipt AI</h1>
+            </div>
+            <nav class="nav">
+                <a href="#upload" class="nav-link active">Upload</a>
+                <a href="#history" class="nav-link">History</a>
+                <a href="#stats" class="nav-link">Statistics</a>
+                <a href="#about" class="nav-link">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Transform Your Shopping Habits</h2>
+            <p>Upload your receipt and discover your environmental impact with AI-powered insights</p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <i class="fas fa-receipt"></i>
+                    <h3 id="total-receipts">0</h3>
+                    <p>Receipts Analyzed</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3 id="avg-score">0</h3>
+                    <p>Avg. Green Score</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-cloud"></i>
+                    <h3 id="co2-saved">0 kg</h3>
+                    <p>CO₂ Awareness</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section id="upload" class="section upload-section">
+        <div class="container">
+            <h2>Upload Your Receipt</h2>
+            <div class="upload-area" id="uploadArea">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <h3>Drag & Drop or Click to Upload</h3>
+                <p>Supports: JPG, PNG, PDF (Max 16MB)</p>
+                <input type="file" id="fileInput" accept="image/*,.pdf" hidden>
+                <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+                    Choose File
+                </button>
+            </div>
+            
+            <!-- Loading Indicator -->
+            <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+                <div class="spinner"></div>
+                <p>Analyzing your receipt...</p>
+            </div>
+
+            <!-- Preview -->
+            <div id="previewSection" class="preview-section" style="display: none;">
+                <h3>Receipt Preview</h3>
+                <img id="previewImage" src="" alt="Receipt Preview">
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="section results-section" style="display: none;">
+        <div class="container">
+            <h2>Analysis Results</h2>
+            
+            <!-- Sustainability Score -->
+            <div class="score-card">
+                <div class="score-circle">
+                    <svg viewBox="0 0 200 200">
+                        <circle cx="100" cy="100" r="90" class="score-bg"></circle>
+                        <circle cx="100" cy="100" r="90" class="score-fill" id="scoreCircle"></circle>
+                    </svg>
+                    <div class="score-text">
+                        <h3 id="overallScore">0</h3>
+                        <p id="scoreGrade">F</p>
+                    </div>
+                </div>
+                <div class="score-details">
+                    <h3>Sustainability Score</h3>
+                    <p id="scoreDescription">Your shopping sustainability rating</p>
+                    <div class="green-swap-badge">
+                        <i class="fas fa-exchange-alt"></i>
+                        <span>Green Swap Score: <strong id="greenSwapScore">0%</strong></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Score Breakdown -->
+            <div class="breakdown-grid">
+                <div class="breakdown-card">
+                    <i class="fas fa-cloud"></i>
+                    <h4>Carbon Footprint</h4>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="carbonProgress"></div>
+                    </div>
+                    <p id="carbonScore">0/100</p>
+                </div>
+                <div class="breakdown-card">
+                    <i class="fas fa-box"></i>
+                    <h4>Packaging</h4>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="packagingProgress"></div>
+                    </div>
+                    <p id="packagingScore">0/100</p>
+                </div>
+                <div class="breakdown-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Local Sourcing</h4>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="sourcingProgress"></div>
+                    </div>
+                    <p id="sourcingScore">0/100</p>
+                </div>
+                <div class="breakdown-card">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Organic</h4>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="organicProgress"></div>
+                    </div>
+                    <p id="organicScore">0/100</p>
+                </div>
+            </div>
+
+            <!-- Products List -->
+            <div class="products-section">
+                <h3>Products Analyzed</h3>
+                <div id="productsList" class="products-list"></div>
+            </div>
+
+            <!-- Recommendations -->
+            <div class="recommendations-section">
+                <h3><i class="fas fa-lightbulb"></i> Green Alternatives</h3>
+                <div id="recommendationsList" class="recommendations-list"></div>
+            </div>
+
+            <!-- Environmental Impact -->
+            <div class="impact-section">
+                <h3>Environmental Impact</h3>
+                <div class="impact-grid">
+                    <div class="impact-card">
+                        <i class="fas fa-smog"></i>
+                        <h4 id="totalCarbon">0 kg</h4>
+                        <p>Total CO₂ Footprint</p>
+                    </div>
+                    <div class="impact-card">
+                        <i class="fas fa-tree"></i>
+                        <h4 id="treesEquivalent">0</h4>
+                        <p>Trees Needed to Offset</p>
+                    </div>
+                    <div class="impact-card">
+                        <i class="fas fa-dollar-sign"></i>
+                        <h4 id="potentialSavings">$0</h4>
+                        <p>Potential Savings</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn btn-primary" onclick="downloadReport()">
+                    <i class="fas fa-download"></i> Download Report
+                </button>
+                <button class="btn btn-secondary" onclick="shareResults()">
+                    <i class="fas fa-share-alt"></i> Share Results
+                </button>
+                <button class="btn btn-outline" onclick="resetUpload()">
+                    <i class="fas fa-redo"></i> Analyze Another
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="section history-section" style="display: none;">
+        <div class="container">
+            <h2>Receipt History</h2>
+            <div id="historyList" class="history-list"></div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="section stats-section" style="display: none;">
+        <div class="container">
+            <h2>Your Impact Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card-large">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Progress Over Time</h3>
+                    <canvas id="progressChart"></canvas>
+                </div>
+                <div class="stat-card-large">
+                    <i class="fas fa-pie-chart"></i>
+                    <h3>Category Breakdown</h3>
+                    <canvas id="categoryChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section" style="display: none;">
+        <div class="container">
+            <h2>About Green Receipt AI</h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Our Mission</h3>
+                    <p>Empowering consumers to make sustainable shopping choices through AI-powered insights and recommendations.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-cogs"></i>
+                    <h3>How It Works</h3>
+                    <ol>
+                        <li>Upload your receipt (photo or PDF)</li>
+                        <li>AI extracts and analyzes products</li>
+                        <li>Get sustainability scores and insights</li>
+                        <li>Discover eco-friendly alternatives</li>
+                    </ol>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>SDG Alignment</h3>
+                    <p>Supporting UN Sustainable Development Goals: Responsible Consumption (SDG 12) and Climate Action (SDG 13).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Green Receipt AI. Making shopping sustainable, one receipt at a time.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+{
+  "categories": {
+    "Fruits & Vegetables": {
+      "keywords": [
+        "apple", "banana", "orange", "tomato", "lettuce", "carrot", "potato",
+        "onion", "garlic", "pepper", "cucumber", "spinach", "broccoli",
+        "cauliflower", "cabbage", "fruit", "vegetable", "avocado", "mango",
+        "strawberry", "blueberry", "grape", "watermelon", "pineapple"
+      ],
+      "sustainability_base": 85,
+      "carbon_footprint": "low",
+      "description": "Fresh produce with minimal environmental impact"
+    },
+    "Meat & Seafood": {
+      "keywords": [
+        "beef", "chicken", "pork", "fish", "salmon", "tuna", "shrimp",
+        "meat", "steak", "bacon", "sausage", "turkey", "lamb", "cod",
+        "tilapia", "ground beef", "chicken breast"
+      ],
+      "sustainability_base": 45,
+      "carbon_footprint": "high",
+      "description": "Animal products with higher carbon footprint"
+    },
+    "Dairy & Eggs": {
+      "keywords": [
+        "milk", "cheese", "yogurt", "butter", "cream", "egg", "dairy",
+        "cheddar", "mozzarella", "parmesan", "ice cream", "sour cream",
+        "cottage cheese", "greek yogurt"
+      ],
+      "sustainability_base": 60,
+      "carbon_footprint": "medium",
+      "description": "Dairy products with moderate environmental impact"
+    },
+    "Bakery": {
+      "keywords": [
+        "bread", "bagel", "muffin", "croissant", "baguette", "roll",
+        "bun", "pastry", "cake", "cookie", "donut", "danish", "scone"
+      ],
+      "sustainability_base": 70,
+      "carbon_footprint": "low",
+      "description": "Baked goods with relatively low impact"
+    },
+    "Beverages": {
+      "keywords": [
+        "water", "juice", "soda", "coffee", "tea", "beer", "wine",
+        "cola", "drink", "beverage", "lemonade", "energy drink",
+        "sports drink", "milk", "almond milk", "oat milk"
+      ],
+      "sustainability_base": 65,
+      "carbon_footprint": "medium",
+      "description": "Drinks with varying environmental impacts"
+    },
+    "Snacks": {
+      "keywords": [
+        "chips", "crackers", "nuts", "popcorn", "pretzels", "candy",
+        "chocolate", "snack", "bar", "granola", "trail mix", "cookies"
+      ],
+      "sustainability_base": 55,
+      "carbon_footprint": "medium",
+      "description": "Packaged snacks with moderate impact"
+    },
+    "Frozen Foods": {
+      "keywords": [
+        "frozen", "ice cream", "pizza", "dinner", "meal", "vegetables",
+        "french fries", "nuggets", "burrito", "lasagna"
+      ],
+      "sustainability_base": 50,
+      "carbon_footprint": "high",
+      "description": "Frozen items requiring energy for storage"
+    },
+    "Canned Goods": {
+      "keywords": [
+        "canned", "can", "soup", "beans", "corn", "peas", "tomatoes",
+        "tuna", "sardines", "chickpeas", "black beans"
+      ],
+      "sustainability_base": 60,
+      "carbon_footprint": "medium",
+      "description": "Preserved foods in recyclable containers"
+    },
+    "Condiments & Sauces": {
+      "keywords": [
+        "ketchup", "mustard", "mayo", "sauce", "dressing", "oil",
+        "vinegar", "salsa", "relish", "hot sauce", "soy sauce",
+        "bbq sauce", "ranch"
+      ],
+      "sustainability_base": 65,
+      "carbon_footprint": "low",
+      "description": "Flavor enhancers with low environmental impact"
+    },
+    "Grains & Pasta": {
+      "keywords": [
+        "rice", "pasta", "noodles", "cereal", "oats", "quinoa",
+        "flour", "grain", "spaghetti", "macaroni", "couscous",
+        "barley", "wheat"
+      ],
+      "sustainability_base": 75,
+      "carbon_footprint": "low",
+      "description": "Staple foods with good sustainability"
+    },
+    "Personal Care": {
+      "keywords": [
+        "shampoo", "soap", "toothpaste", "deodorant", "lotion",
+        "tissue", "toilet paper", "body wash", "conditioner",
+        "face wash", "moisturizer"
+      ],
+      "sustainability_base": 50,
+      "carbon_footprint": "medium",
+      "description": "Hygiene products with packaging concerns"
+    },
+    "Household Cleaning": {
+      "keywords": [
+        "detergent", "cleaner", "bleach", "soap", "wipes", "spray",
+        "dish", "laundry", "disinfectant", "all-purpose",
+        "glass cleaner", "floor cleaner"
+      ],
+      "sustainability_base": 45,
+      "carbon_footprint": "medium",
+      "description": "Cleaning products with chemical concerns"
+    },
+    "Paper Products": {
+      "keywords": [
+        "paper", "towel", "napkin", "tissue", "plate", "cup",
+        "bag", "paper towels", "toilet paper", "facial tissue"
+      ],
+      "sustainability_base": 40,
+      "carbon_footprint": "high",
+      "description": "Single-use paper items with high impact"
+    },
+    "Other": {
+      "keywords": [],
+      "sustainability_base": 50,
+      "carbon_footprint": "medium",
+      "description": "Miscellaneous items"
+    }
+  },
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2024-01-01",
+    "total_categories": 14
+  }
+}

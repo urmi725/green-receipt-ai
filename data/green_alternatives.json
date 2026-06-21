@@ -1,0 +1,268 @@
+{
+  "alternatives": {
+    "Meat & Seafood": [
+      {
+        "original": "Beef",
+        "alternative": "Plant-based meat (Beyond/Impossible)",
+        "sustainability_improvement": 85,
+        "carbon_savings": 5.5,
+        "price_difference": 0.20,
+        "reason": "Plant-based alternatives reduce carbon emissions by 90%",
+        "availability": "Most supermarkets",
+        "category": "Meat & Seafood"
+      },
+      {
+        "original": "Chicken",
+        "alternative": "Tofu or Tempeh",
+        "sustainability_improvement": 70,
+        "carbon_savings": 3.5,
+        "price_difference": -0.30,
+        "reason": "Soy-based proteins have much lower environmental impact",
+        "availability": "Widely available",
+        "category": "Meat & Seafood"
+      },
+      {
+        "original": "Ground beef",
+        "alternative": "Lentils or mushrooms",
+        "sustainability_improvement": 80,
+        "carbon_savings": 4.8,
+        "price_difference": -1.50,
+        "reason": "Plant-based proteins with excellent nutritional value",
+        "availability": "All grocery stores",
+        "category": "Meat & Seafood"
+      }
+    ],
+    "Paper Products": [
+      {
+        "original": "Paper towels",
+        "alternative": "Reusable cloth towels",
+        "sustainability_improvement": 95,
+        "carbon_savings": 2.8,
+        "price_difference": -2.00,
+        "reason": "Eliminates single-use waste and saves money long-term",
+        "availability": "Any store",
+        "category": "Paper Products"
+      },
+      {
+        "original": "Disposable plates",
+        "alternative": "Bamboo or compostable plates",
+        "sustainability_improvement": 60,
+        "carbon_savings": 1.5,
+        "price_difference": 0.50,
+        "reason": "Biodegradable and renewable resource",
+        "availability": "Eco-friendly stores",
+        "category": "Paper Products"
+      },
+      {
+        "original": "Paper napkins",
+        "alternative": "Cloth napkins",
+        "sustainability_improvement": 90,
+        "carbon_savings": 1.2,
+        "price_difference": -1.00,
+        "reason": "Reusable and reduces waste significantly",
+        "availability": "Department stores",
+        "category": "Paper Products"
+      }
+    ],
+    "Household Cleaning": [
+      {
+        "original": "Chemical cleaners",
+        "alternative": "Eco-friendly cleaning products",
+        "sustainability_improvement": 75,
+        "carbon_savings": 1.8,
+        "price_difference": 0.30,
+        "reason": "Non-toxic, biodegradable ingredients",
+        "availability": "Most supermarkets",
+        "category": "Household Cleaning"
+      },
+      {
+        "original": "Plastic bottles",
+        "alternative": "Concentrated refills",
+        "sustainability_improvement": 80,
+        "carbon_savings": 2.0,
+        "price_difference": -0.50,
+        "reason": "Reduces plastic waste by 90%",
+        "availability": "Specialty stores",
+        "category": "Household Cleaning"
+      },
+      {
+        "original": "Bleach",
+        "alternative": "Vinegar and baking soda",
+        "sustainability_improvement": 85,
+        "carbon_savings": 1.5,
+        "price_difference": -2.00,
+        "reason": "Natural, effective, and safe cleaning solution",
+        "availability": "All grocery stores",
+        "category": "Household Cleaning"
+      }
+    ],
+    "Personal Care": [
+      {
+        "original": "Plastic toothbrush",
+        "alternative": "Bamboo toothbrush",
+        "sustainability_improvement": 85,
+        "carbon_savings": 0.5,
+        "price_difference": 0.10,
+        "reason": "Biodegradable and sustainable material",
+        "availability": "Most stores",
+        "category": "Personal Care"
+      },
+      {
+        "original": "Liquid soap in plastic",
+        "alternative": "Bar soap",
+        "sustainability_improvement": 70,
+        "carbon_savings": 0.8,
+        "price_difference": -0.20,
+        "reason": "Minimal packaging, lasts longer",
+        "availability": "Everywhere",
+        "category": "Personal Care"
+      },
+      {
+        "original": "Disposable razors",
+        "alternative": "Safety razor",
+        "sustainability_improvement": 90,
+        "carbon_savings": 1.0,
+        "price_difference": 5.00,
+        "reason": "One-time investment, replaceable blades reduce waste",
+        "availability": "Drugstores",
+        "category": "Personal Care"
+      },
+      {
+        "original": "Plastic shampoo bottle",
+        "alternative": "Shampoo bar",
+        "sustainability_improvement": 75,
+        "carbon_savings": 0.6,
+        "price_difference": 0.00,
+        "reason": "Zero plastic packaging, concentrated formula",
+        "availability": "Health stores",
+        "category": "Personal Care"
+      }
+    ],
+    "Beverages": [
+      {
+        "original": "Bottled water",
+        "alternative": "Reusable water bottle + filter",
+        "sustainability_improvement": 90,
+        "carbon_savings": 0.9,
+        "price_difference": -5.00,
+        "reason": "Eliminates plastic bottle waste",
+        "availability": "Any store",
+        "category": "Beverages"
+      },
+      {
+        "original": "Canned soda",
+        "alternative": "SodaStream or similar",
+        "sustainability_improvement": 75,
+        "carbon_savings": 1.2,
+        "price_difference": -1.00,
+        "reason": "Reduces packaging and transport emissions",
+        "availability": "Electronics stores",
+        "category": "Beverages"
+      },
+      {
+        "original": "Individual juice boxes",
+        "alternative": "Bulk juice in glass bottles",
+        "sustainability_improvement": 65,
+        "carbon_savings": 0.7,
+        "price_difference": -0.50,
+        "reason": "Less packaging waste per serving",
+        "availability": "Supermarkets",
+        "category": "Beverages"
+      }
+    ],
+    "Snacks": [
+      {
+        "original": "Individually wrapped snacks",
+        "alternative": "Bulk snacks in reusable containers",
+        "sustainability_improvement": 80,
+        "carbon_savings": 1.0,
+        "price_difference": -0.40,
+        "reason": "Reduces packaging waste significantly",
+        "availability": "Bulk stores",
+        "category": "Snacks"
+      },
+      {
+        "original": "Plastic-wrapped candy",
+        "alternative": "Bulk candy or paper-wrapped",
+        "sustainability_improvement": 70,
+        "carbon_savings": 0.5,
+        "price_difference": -0.30,
+        "reason": "Less plastic packaging",
+        "availability": "Candy stores",
+        "category": "Snacks"
+      }
+    ],
+    "Dairy & Eggs": [
+      {
+        "original": "Regular milk",
+        "alternative": "Oat or almond milk",
+        "sustainability_improvement": 65,
+        "carbon_savings": 1.8,
+        "price_difference": 0.30,
+        "reason": "Plant-based milk has lower carbon footprint",
+        "availability": "Most supermarkets",
+        "category": "Dairy & Eggs"
+      },
+      {
+        "original": "Conventional eggs",
+        "alternative": "Pasture-raised eggs",
+        "sustainability_improvement": 50,
+        "carbon_savings": 0.4,
+        "price_difference": 1.50,
+        "reason": "Better animal welfare and environmental practices",
+        "availability": "Supermarkets",
+        "category": "Dairy & Eggs"
+      },
+      {
+        "original": "Plastic yogurt cups",
+        "alternative": "Glass jar yogurt",
+        "sustainability_improvement": 60,
+        "carbon_savings": 0.3,
+        "price_difference": 0.50,
+        "reason": "Reusable glass containers",
+        "availability": "Health food stores",
+        "category": "Dairy & Eggs"
+      }
+    ],
+    "Frozen Foods": [
+      {
+        "original": "Frozen dinners",
+        "alternative": "Fresh meal prep",
+        "sustainability_improvement": 70,
+        "carbon_savings": 1.5,
+        "price_difference": -1.00,
+        "reason": "Reduces energy use and packaging",
+        "availability": "Make at home",
+        "category": "Frozen Foods"
+      },
+      {
+        "original": "Frozen vegetables in plastic",
+        "alternative": "Fresh local vegetables",
+        "sustainability_improvement": 60,
+        "carbon_savings": 1.0,
+        "price_difference": 0.00,
+        "reason": "Supports local farmers, less processing",
+        "availability": "Farmers markets",
+        "category": "Frozen Foods"
+      }
+    ],
+    "Bakery": [
+      {
+        "original": "Pre-packaged bread",
+        "alternative": "Bakery bread in paper bag",
+        "sustainability_improvement": 55,
+        "carbon_savings": 0.4,
+        "price_difference": 0.20,
+        "reason": "Less plastic packaging, fresher",
+        "availability": "Local bakeries",
+        "category": "Bakery"
+      }
+    ]
+  },
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2024-01-01",
+    "total_alternatives": 28,
+    "categories_covered": 9
+  }
+}
